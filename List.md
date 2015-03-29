@@ -23,4 +23,5 @@ Ogni list prevede questi campi:
 - Ha molti Items
 - Ha molte Clauses
 - Ha molti Download
+- Ha molti Tags
 - Appartiene ad un utente
