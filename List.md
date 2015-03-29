@@ -1,4 +1,4 @@
-# Checklist
+# List
 
 Checklist è un tool per la creazione di procedure, costituite da step (anche non sequenziali) necessari al completamento di un'attività.
 Può servire per l'elenco dei documenti (e delle attività) necessarie, ad esempio, per:
@@ -10,7 +10,7 @@ Può servire per l'elenco dei documenti (e delle attività) necessarie, ad esemp
 - et al.
 
 ## Campi
-Ogni checklist prevede questi campi:
+Ogni list prevede questi campi:
 - name
 - description
 - user_id
