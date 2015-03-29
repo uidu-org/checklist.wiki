@@ -15,7 +15,6 @@ Ogni checklist prevede questi campi:
 - description
 - user_id
 - published_at
-- page_views
 - items_count
 - clauses_count
 - downloads_count
