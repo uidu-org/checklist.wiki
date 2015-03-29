@@ -20,7 +20,7 @@ Ogni checklist prevede questi campi:
 - clauses_count
 - downloads_count
 
-* Relazioni
+### Relazioni
 - Ha molti Items
 - Ha molte Clauses
 - Ha molti Download
